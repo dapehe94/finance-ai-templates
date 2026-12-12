@@ -1,0 +1,6 @@
+{
+  "rounding_tolerance": "1.00",
+  "accept_tolerance": "5.00",
+  "materiality": "10000.00",
+  "bulk_group_materiality": "25000.00"
+}

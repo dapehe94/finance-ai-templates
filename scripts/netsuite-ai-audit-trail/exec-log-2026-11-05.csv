@@ -1,0 +1,3 @@
+Date,Duration,Status,User,HTTP Status,Method,URL Path
+2026-11-03 10:15,0.5 s,Success,tom.hale@example.com,200,POST,/services/mcp/v1/all
+2026-11-04 12:40,0.6 s,Success,ana.ruiz@example.com,200,POST,/services/mcp/v1/all

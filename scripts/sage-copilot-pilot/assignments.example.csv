@@ -1,0 +1,8 @@
+user,role
+ap.clerk1,AP Clerk
+ap.clerk2,AP Clerk
+ap.manager,AP Manager
+ap.manager,AP Clerk
+controller,Controller
+fpa.analyst,FP&A Analyst
+fpa.analyst,AGENT Spend Analytics

@@ -1,0 +1,11 @@
+{
+  "label": "Read-only close prep (fictitious)",
+  "session_role": "AF Finance Analyst MCP",
+  "calls": [
+    {"tool": "ns_getSessionInfo", "args": {}},
+    {"tool": "ns_listSavedSearches", "args": {}},
+    {"tool": "ns_runSavedSearch", "args": {"searchId": "customsearch_af_open_periods"}},
+    {"tool": "ns_runCustomSuiteQL", "args": {"query": "SELECT id, trandate FROM transaction WHERE type = 'Journal' FETCH FIRST 10 ROWS ONLY"}},
+    {"tool": "ns_runReport", "args": {"reportId": "BALANCE_SHEET"}}
+  ]
+}

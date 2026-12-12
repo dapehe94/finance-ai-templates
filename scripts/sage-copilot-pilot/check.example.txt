@@ -1,0 +1,10 @@
+Sage Intacct agent access review (Agents Finance template)
+
+Effective access rows (agent x user x object): 11
+Findings: HIGH 4 · MEDIUM 1 · LOW 0
+
+[HIGH] ROLE_DRIFT agent=Vendor Insights (example partner agent) object=Vendor: Agent role gained edit since the baseline. Was it a developer update?
+[HIGH] WRITE_ON_SENSITIVE agent=Vendor Insights (example partner agent) user=ap.clerk1 object=Vendor: Through the agent this user could edit on a sensitive object.
+[HIGH] WRITE_ON_SENSITIVE agent=Vendor Insights (example partner agent) user=ap.clerk2 object=Vendor: Through the agent this user could edit on a sensitive object.
+[HIGH] WRITE_ON_SENSITIVE agent=Vendor Insights (example partner agent) user=ap.manager object=Vendor: Through the agent this user could edit on a sensitive object.
+[MEDIUM] AGENT_ROLE_ON_USER agent=AGENT Spend Analytics user=fpa.analyst: Agent role assigned to a person: they inherit any future permissions the agent's developer adds.

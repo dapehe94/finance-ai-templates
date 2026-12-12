@@ -1,0 +1,8 @@
+nombre_original;codigo;tipo;nota
+Interiores Brisamar SL;C001;cliente;EJEMPLO INVENTADO - guarda esta tabla en tu ordenador y no la subas nunca
+Catering Robledal SL;C002;cliente;EJEMPLO INVENTADO
+Construcciones Norte Puerta SA;C003;cliente;EJEMPLO INVENTADO
+Imprenta Delta SL;C004;cliente;EJEMPLO INVENTADO
+Suministros Oficina Puerto SL;P001;proveedor;EJEMPLO INVENTADO
+Logística Meridiano SL;P002;proveedor;EJEMPLO INVENTADO
+Ana Ejemplo (empleada);E001;empleado;EJEMPLO INVENTADO - quita los nombres de personas salvo que la tarea los necesite

@@ -1,0 +1,10 @@
+agent,process,action_type,llm_type,environment,factor,tokens_per_action,units_per_action,actions_per_run,runs_per_month,units_per_month,note
+Ledger Agentic Application - daily flux outcome,record to report,fusion_claw,frontier,production,20,40000,80,6,22,10560,
+Ledger Agentic Application - Ask Oracle questions,record to report,general,balanced,production,5,6000,5,1,400,2000,
+Payables Agent - invoice ingestion,accounts payable,general,basic,production,0,9000,0,3,4000,0,"0 AI Units; Oracle recommends non-Basic models for planning, tool calling and high volumes"
+Payables Period Close Workspace,accounts payable,general,balanced,production,5,15000,10,4,20,800,
+Payments Agent - early-pay offers,payments,general,balanced,production,5,12000,10,3,60,1800,
+Cash Processing Agent - bank statement reconciliation,treasury,general,balanced,production,5,20000,10,2,110,2200,
+Collector Workspace - account research,collections,fusion_claw,byo,production,10,30000,30,4,150,18000,"BYO LLM: AI Units still decrement, and you also pay your model provider"
+Close pack PDF report,record to report,document,frontier,production,20,60000,120,1,1,120,
+Ledger outcome testing,record to report,fusion_claw,frontier,test,20,40000,80,6,15,7200,

@@ -1,0 +1,16 @@
+n;fase;comprobacion;como_ayuda_la_ia;quien_decide_o_firma;hecho_por;fecha
+1;"Antes del 31 de diciembre";"Acordar calendario de cierre, responsables y plazos";"El prompt 1 lo convierte en un plan con fechas";"El controller aprueba el plan";;
+2;"Antes del 31 de diciembre";"Preparar el recuento de existencias y las reglas de corte (mercancía en tránsito, devoluciones)";"El prompt 1 lo añade al plan";"Almacén y finanzas hacen el recuento";;
+3;"Antes del 31 de diciembre";"Actualizar el registro de inmovilizado: altas y bajas del año";"El prompt 2 compara registro y contabilidad";"Alguien confirma cada baja";;
+4;"Antes del 31 de diciembre";"Reclamar facturas de proveedores de bienes y servicios de diciembre";"Redactar los correos de reclamación";"Cuentas a pagar los envía";;
+5;"Antes del 31 de diciembre";"Confirmar bonus y comisiones aprobados en 2026 que se pagan en 2027";"El prompt 4 propone la periodificación";"RR. HH. o el CFO confirman el importe";;
+6;"Fecha de cierre";"Descargar extractos de bancos, tarjetas y préstamos a 31 de diciembre";"Ninguna: se piden al banco";"Tesorería";;
+7;"Después del 31 de diciembre";"Conciliar cada banco y préstamo con su extracto";"El prompt 2 cuadra contabilidad y extracto";"Prepara uno, revisa otro";;
+8;"Después del 31 de diciembre";"Revisar la antigüedad de clientes y listar saldos antiguos para decidir";"El prompt 2 los señala; el prompt 4 los deja como decisión";"Una persona decide el deterioro";;
+9;"Después del 31 de diciembre";"Facturas pendientes de recibir por bienes y servicios ya recibidos";"El prompt 4 propone asientos a partir de tu lista";"El revisor aprueba";;
+10;"Después del 31 de diciembre";"Gastos anticipados e ingresos anticipados (periodificaciones)";"El prompt 4 calcula los meses";"El revisor aprueba";;
+11;"Después del 31 de diciembre";"Amortización hasta el 31 de diciembre y cuadre del registro con contabilidad";"El prompt 2 lo cuadra";"El revisor aprueba";;
+12;"Después del 31 de diciembre";"Dejar a cero las partidas pendientes de aplicación (555)";"El prompt 2 señala cualquier saldo";"Se investiga; nada de asientos de cuadre";;
+13;"Después del 31 de diciembre";"Cuadrar cuentas fiscales (IVA o IGIC, retenciones) con las declaraciones";"El prompt 2 las cuadra";"El responsable fiscal confirma";;
+14;"Después del 31 de diciembre";"Revisión interanual del balance";"El prompt 3 prepara las preguntas";"Quien preparó responde y el revisor lee";;
+15;"Entrega";"Nota de cierre, paquete para auditor o asesor y bloqueo del periodo";"Los prompts 5 y 6 recomprueban y redactan la nota";"El CFO firma; se bloquea el periodo en el ERP";;

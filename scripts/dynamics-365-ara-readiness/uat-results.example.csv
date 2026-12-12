@@ -1,0 +1,15 @@
+test_id,must_pass,result,note
+T01,yes,PASS,No suggestions before the settings were confirmed (fictitious)
+T02,yes,PASS,
+T03,yes,PASS,
+T04,yes,PASS,
+T05,yes,PASS,
+T06,yes,PASS,12 journals created and posted in one submission (fictitious)
+T07,yes,PASS,Exception reopened; posted journal still posted - reversal done by hand (fictitious)
+T08,no,FAIL,Message did not say how many rows were skipped (fictitious)
+T09,yes,NOT_RUN,Sandbox limit test not scheduled yet
+T10,yes,PASS,
+T11,yes,PASS,
+T12,no,NOT_RUN,
+T13,no,PASS,
+T14,no,NOT_RUN,

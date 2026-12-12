@@ -1,0 +1,11 @@
+proposal_id,counterparty,doc_number,gross,status,issues
+P-01,Gestoría Medina SLP,GM-2026-214,423.50,READY,
+P-02,Ferretería Ruiz SA,FR-2026-0388,453.75,BLOCK,DUPLICATE_LEDGER: already booked as AS-2026-0912 (same amount)
+P-03,Suministros Delta SL,SD-5531,1500.40,NEEDS_REVIEW,SCREEN_ROUTE: keyed through computer use: check the record in the app
+P-04,Maquinaria Iberia SA,MI-2026-071,5808.00,NEEDS_APPROVAL,NEEDS_APPROVAL: gross 5808.00 above 3000: named second approver required
+P-05,Imprenta Sol SL,IS-0099,217.80,BLOCK,CLOSED_PERIOD: 2026-10-28 <= closed through 2026-10-31
+P-06,Transportes Faro SL,TF-1207,312.60,BLOCK,ARITHMETIC: tax 52.60 vs net x rate 54.60
+P-07,Gestoría Medina SLP,GM-2026-215,423.50,BLOCK,COMPANY_MISMATCH: Taller Sur SL is not Taller Norte SL | FLAGGED: client switched
+P-08,Seguros Roque SA,SR-88213,95.00,BLOCK,ACCOUNT_RESTRICTED: 572000 is posted by people only | STATUS_UNKNOWN: check the accounting app before retrying | SELF_APPROVAL: approved by chatgpt
+P-09,Café Plaza SL,,48.15,BLOCK,MISSING_FIELD: doc_number | TAX_RATE: 7% not allowed for Taller Norte SL | READ_ONLY_ROUTE: xero only reads: a person keys it in the app | FLAGGED: IGIC or IVA unclear
+P-10,Gestoría Medina SLP,GM-2026-214,423.50,BLOCK,DUPLICATE_BATCH: same document as P-01

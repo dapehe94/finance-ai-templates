@@ -1,0 +1,7 @@
+customer_id,customer,reply_received_by_auditor,balance_confirmed_by_customer,customer_comment
+C01,Alpha Retail Ltd (invented),2027-01-12,7350.00,Agreed
+C02,Beta Hotels Ltd (invented),2027-01-14,9980.00,We paid INV-2026-1347 (2500.00) by bank transfer on 30/12/2026
+C03,Gamma Clinics Ltd (invented),2027-01-15,4760.00,840.00 withheld on INV-2026-1290: damaged goods; credit note requested on 18/12/2026
+C04,Delta Foods Ltd (invented),,,No reply
+C05,Epsilon Studio Ltd (invented),2027-01-13,3520.00,Includes your delivery note DN-2026-0911 of 31/12/2026 for 1210.00
+C06,Zeta Logistics Ltd (invented),2027-01-12,6750.00,Agreed

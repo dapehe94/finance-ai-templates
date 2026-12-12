@@ -1,0 +1,16 @@
+# Agents Finance template, licence MIT-0.
+# Add to the repository's own .gitignore (commit it):
+**/.claude/settings.local.json
+.env
+.env.*
+
+# Add to .dockerignore next to every Dockerfile:
+.git
+.env
+.env.*
+.claude/
+CLAUDE.md
+.mcp.json
+.codex/
+.cursor/
+.gemini/

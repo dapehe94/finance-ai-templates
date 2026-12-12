@@ -1,0 +1,7 @@
+id_cliente,cliente,respuesta_recibida_por_auditor,saldo_confirmado_por_cliente,comentario_cliente
+C01,Alfa Comercial S.L. (inventado),2027-01-12,7350.00,Conforme
+C02,Beta Hoteles S.A. (inventado),2027-01-14,9980.00,Pagamos la F-2026-1347 (2500.00) por transferencia el 30/12/2026
+C03,Gamma Clínicas S.L. (inventado),2027-01-15,4760.00,Retenemos 840.00 de la F-2026-1290 por mercancía dañada; abono solicitado el 18/12/2026
+C04,Delta Alimentación S.L. (inventado),,,Sin respuesta
+C05,Épsilon Estudio S.L. (inventado),2027-01-13,3520.00,Incluye vuestro albarán AL-2026-0911 del 31/12/2026 por 1210.00
+C06,Zeta Logística S.L. (inventado),2027-01-12,6750.00,Conforme

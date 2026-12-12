@@ -1,0 +1,17 @@
+{
+  "_comment": "Agents Finance template (MIT-0). Fictitious group policy for the shadow check. Replace every value with your own treasury policy.",
+  "as_of": "2026-11-24",
+  "max_statement_age_days": 1,
+  "blocked_accounts": [],
+  "allowed_intercompany_routes": [["DE01", "PT01"], ["DE01", "ES01"]],
+  "hard_cap_per_transfer": {"EUR": 500000, "USD": 250000},
+  "second_approver_above": {"EUR": 250000, "USD": 100000},
+  "max_share_per_bank_pct": 60,
+  "ai_units_estimate": {
+    "agent_tier": "standard",
+    "runs_per_day": 2,
+    "actions_per_run": 12,
+    "working_days_per_month": 21,
+    "contract_price_per_ai_unit": null
+  }
+}

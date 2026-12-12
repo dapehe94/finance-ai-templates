@@ -1,0 +1,17 @@
+{
+  "planned_lock_date": "2026-11-30",
+  "high_value_amount": 2500,
+  "match_review_amount": 500,
+  "receipt_required_amount": 75,
+  "random_rate": 0.1,
+  "min_random": 3,
+  "seed": 2026,
+  "sensitive_accounts": ["835", "880", "881", "900", "9999"],
+  "allowed_tax_by_account": {
+    "400": ["20% (VAT on Expenses)", "No VAT"],
+    "404": ["No VAT"],
+    "429": ["20% (VAT on Expenses)", "Exempt Expenses"],
+    "200": ["20% (VAT on Income)"]
+  },
+  "columns": {}
+}

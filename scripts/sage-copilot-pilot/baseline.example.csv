@@ -1,0 +1,7 @@
+role,object,permissions
+AGENT Vendor Insights,AP Bill,List|View
+AGENT Vendor Insights,Vendor,List|View
+AGENT Vendor Insights,AP Payment,List|View
+AGENT Spend Analytics,GL Account balance,List|View
+AGENT Spend Analytics,Budget,List|View
+AGENT Spend Analytics,AR Invoice,List|View

@@ -1,0 +1,13 @@
+no,check,how,who,result_ok_query_stop,notes
+1,Addressed to us,Our company name and tax ID are correct on the invoice,Person,,
+2,Required details,"Number, date, supplier name and tax ID, description, VAT rate and amount are present (prompt 1)","AI drafts, person reads",,
+3,Arithmetic with working,"Every line, the net, the VAT and the total are recalculated on the page before any verdict (prompt 2)","AI drafts, person reads",,
+4,Purchase order and receipt,"Price and quantity match the PO, and the goods or service were received (prompt 3)","AI drafts, person reads",,
+5,Not already paid,"No paid invoice with the same number, or the same supplier and total a few days apart (prompt 3)","AI drafts, person reads",,
+6,Bank details,The account on the invoice matches the supplier master (prompt 4),"AI flags, person decides",,
+7,Any bank change verified,"Called the supplier on the phone number already on file, never one from the invoice or email",Person,,
+8,Sender and tone,"Usual email domain; urgency, secrecy or new contacts treated as warning signs (prompt 4)","AI flags, person decides",,
+9,Second approver,A different person approves any bank change from the one who releases the payment,Person,,
+10,Payee check at the bank,Read the bank's verification-of-payee result before authorising a euro transfer,Person,,
+11,Queries sent by you,"Query emails go to the contact in the supplier master, from your own mailbox (prompt 5)",Person,,
+12,Record,"Result, date and who checked it written next to the invoice",Person,,

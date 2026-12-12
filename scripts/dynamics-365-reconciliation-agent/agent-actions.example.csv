@@ -1,0 +1,8 @@
+legal_entity,area,voucher,main_account,issue_type,difference,suggested_action,final_action,actioned_by,reviewed_by,comment,group_id,undone
+EU01,AP,APINV-1003,200100,in_subledger_not_in_ledger,-860.00,Create journal entry,Create journal entry,ana.r,,Invoice in subledger; transfer to GL was pending. Posted by batch.,G2,no
+EU01,AP,APINV-1004,200100,voucher_amount_mismatch,-27000.00,Create journal entry,Create journal entry,ana.r,ana.r,Digits transposed in GL (14200 vs 41200).,G2,no
+EU01,AP,GJ-0901,200100,in_ledger_not_in_subledger,2500.00,Reverse,Reverse,luis.m,marta.p,Manual journal to AP control account; main account now blocks manual entry.,,no
+EU01,BANK,BNK-5003,110200,in_subledger_not_in_ledger,-145.90,Link transactions,Accept without change,luis.m,,Bank fee,,no
+EU01,AR,ARINV-3002,130100,rounding,0.60,Accept without change,Accept without change,ana.r,,Currency rounding on conversion.,,no
+US01,AP,APINV-7002,200100,voucher_amount_mismatch,-18.00,Create journal entry,Create journal entry,kim.t,,,G1,no
+US01,AR,GJ-0950,130100,in_ledger_not_in_subledger,-312.00,Reverse,Reverse,kim.t,,Reversed; then undone because it is a valid accrual.,G1,yes

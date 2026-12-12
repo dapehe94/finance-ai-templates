@@ -1,0 +1,8 @@
+Total estimate: 42,680 AI Units per month
+Non-pooled allocation: 30,000 | pooled per month: 0
+Over allocation: 12,680 AI Units (list price US$126.80 per month)
+  production: 35,480
+  test: 7,200
+[HIGH] line 11 Cash positioning outcome (misconfigured): 'fusion_claw' is n/a on a balanced LLM in Oracle's table; pick another model tier
+[HIGH] estimate 42,680 AI Units/month exceeds allocation 30,000: plan a budget, auto-stop and a purchase decision before go-live
+[MEDIUM] 7,200 AI Units/month planned outside production: Oracle counts development and test usage too

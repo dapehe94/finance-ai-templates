@@ -1,0 +1,12 @@
+account,balance_31_12_2025,ledger_31_12_2026,support_31_12_2026,support_document
+"Bank current account (Example Bank)",52100.40,48320.15,47070.15,"Bank statement at 31/12/2026: last movement 31/12 loan instalment -1,250.00"
+"Trade receivables",72000.00,96400.00,96400.00,"Aged receivables list at 31/12/2026: 7,800.00 overdue more than 365 days (one customer)"
+"Inventory",38900.00,41200.00,39650.00,"Physical count 31/12/2026, valued at cost"
+"Prepaid expenses",3400.00,0.00,3600.00,"Insurance policy 4,800.00 paid 01/10/2026, cover 01/10/2026-30/09/2027"
+"Computer equipment (cost)",58000.00,62000.00,59500.00,"Fixed asset register: laptop (cost 2,500.00) scrapped in August 2026, no proceeds"
+"Accumulated depreciation, computer equipment",-16900.00,-21700.00,-20450.00,"Fixed asset register (laptop accumulated depreciation 1,250.00 removed)"
+"Trade payables",-31200.00,-38900.00,-38900.00,"Payables list at 31/12/2026"
+"Accrued salaries",0.00,0.00,-6000.00,"December bonus 6,000.00 approved 15/12/2026, paid with January payroll"
+"Suspense account",0.00,1180.00,0.00,"No support: should be zero at year end"
+"VAT payable",-8450.00,-9870.00,-9870.00,"Q4 2026 VAT return draft"
+"Bank loan, short term",-40000.00,-25000.00,-23750.00,"Loan statement at 31/12/2026"

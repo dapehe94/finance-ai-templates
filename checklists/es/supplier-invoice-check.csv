@@ -1,0 +1,13 @@
+n,comprobacion,como,quien,resultado_ok_consulta_stop,notas
+1,Va a nuestro nombre,Razón social y NIF de nuestra empresa correctos en la factura,Persona,,
+2,Datos obligatorios,"Número, fecha, emisor y NIF, descripción, tipo y cuota de IVA o IGIC presentes (prompt 1)","La IA prepara, la persona lee",,
+3,Cuentas con el cálculo a la vista,"Cada línea, la base, el impuesto y el total recalculados antes de cualquier veredicto (prompt 2)","La IA prepara, la persona lee",,
+4,Pedido y recepción,Precio y cantidad coinciden con el pedido y la mercancía o el servicio se ha recibido (prompt 3),"La IA prepara, la persona lee",,
+5,No está ya pagada,"Ninguna factura pagada con el mismo número, o del mismo proveedor e importe con pocos días de diferencia (prompt 3)","La IA prepara, la persona lee",,
+6,Cuenta bancaria,La cuenta de la factura coincide con la del maestro de proveedores (prompt 4),"La IA avisa, la persona decide",,
+7,Cambio de cuenta verificado,"Llamada al proveedor al teléfono que ya consta en la ficha, nunca al de la factura o el correo",Persona,,
+8,Remitente y tono,"Dominio de correo habitual; urgencia, secreto o contactos nuevos tratados como señales de alarma (prompt 4)","La IA avisa, la persona decide",,
+9,Segunda aprobación,Una persona distinta de la que lanza el pago aprueba cualquier cambio de cuenta,Persona,,
+10,Verificación del beneficiario,Leer el aviso del banco sobre el titular de la cuenta antes de autorizar la transferencia,Persona,,
+11,Consultas enviadas por ti,"Los correos de consulta van al contacto del maestro de proveedores, desde tu propio buzón (prompt 5)",Persona,,
+12,Registro,"Resultado, fecha y quién lo revisó anotados junto a la factura",Persona,,

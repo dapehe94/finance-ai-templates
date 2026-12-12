@@ -1,0 +1,5 @@
+id_proveedor,proveedor,numero_factura,fecha_factura,total_eur,fecha_pago
+V005,Limpiezas Fresno (inventada),FW-2026-104,2026-10-02,459.80,2026-10-30
+V001,Papelería Norte (inventada),NL-2026-0874,2026-11-03,612.92,2026-11-25
+V005,Limpiezas Fresno (inventada),FW-2026-118,2026-11-03,459.80,2026-11-28
+V004,Delta Servicios TI (inventada),DIT-2026-0381,2026-11-01,1028.50,2026-11-28

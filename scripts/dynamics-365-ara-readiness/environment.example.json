@@ -1,0 +1,45 @@
+{
+  "_comment": "Fictitious example. Fill in by hand from LCS, Feature management, Power Platform admin center and Copilot Studio. Agents Finance template, MIT-0.",
+  "environment_name": "CONTOSO-UAT (fictitious)",
+  "checked_on": "2026-11-30",
+  "finance_version": "10.0.47",
+  "packages": {
+    "copilot_for_finance_and_operations_apps": "1.0.3048.2",
+    "copilot_in_dynamics_365_finance": "1.0.3049.1"
+  },
+  "features_enabled": [
+    "Immersive Home",
+    "Agent management",
+    "(Production ready preview) Account reconciliation agent"
+  ],
+  "copilot_studio": { "agent_published": true, "shared_with_org": false },
+  "move_data_across_regions": { "enabled": true, "approved_by": "Data protection officer, ticket DP-0000" },
+  "billing": { "credits_assigned_to_environment": true },
+  "agent_identity": {
+    "dedicated": true,
+    "dataverse_roles": ["Finance and Operations basic user", "Account reconciliation agent role", "Environment maker"],
+    "finance_roles": ["Account reconciliation agent", "System user", "System administrator"]
+  },
+  "agent_settings": {
+    "last_manually_reconciled_period_end": "2026-11-30",
+    "start_date": "2026-12-01",
+    "modules_in_priority_order": ["Accounts payable", "Bank"],
+    "legal_entities": ["EU01"],
+    "pilot_max_modules": 1,
+    "pilot_max_legal_entities": 1,
+    "exception_limit": { "type": "monthly", "value": 300 },
+    "alerts": { "limit_alert": true, "notify_if_run_skipped": false },
+    "settings_reviewed_by": "Group controller"
+  },
+  "process_automation": { "polling_batch_status": "Waiting", "frequency_hours": 6 },
+  "credits": {
+    "expected_exceptions_per_month": 420,
+    "credits_per_exception": 2,
+    "credits_available_per_month": 1000,
+    "rate_source": "proMX article of 11 Nov 2026, not on Microsoft Learn: confirm in Microsoft's agent usage estimator"
+  },
+  "activity_retention_days": 90,
+  "evidence_retention_needed_days": 400,
+  "activity_export_scheduled": false,
+  "cancel_procedure_owner": "ERP administrator"
+}

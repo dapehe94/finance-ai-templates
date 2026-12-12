@@ -1,0 +1,15 @@
+test_id,must_pass,area,what_to_do,expected_result_per_microsoft_docs,what_to_record
+T01,yes,Settings,"Enable the agent and fill in start date, modules, limits and alerts, but do not confirm the settings",The agent does not run until the settings are confirmed,Screenshot of the settings page and the empty agent card
+T02,yes,Voucher amount mismatch,Create a test voucher whose subledger and ledger amounts differ and wait for (or force) the automatic run,"The exception shows a Suggested action, an Analysis and a Justification; the agent proposes an action such as Create journal entry",Exception ID and the three AI fields
+T03,yes,In subledger not in ledger,Pick a suggested Create journal entry and open it,"A slider opens to complete the journal; the default journal name comes from General ledger parameters",Journal number and whether you posted it
+T04,yes,In ledger not in subledger,Use Reverse general ledger voucher from the workspace,The reversing entry is created without leaving the workspace,Original and reversing voucher numbers
+T05,yes,Accept without change,Accept a rounding difference below your tolerance and add a comment,The exception is cleared and moves to Addressed exceptions,Amount and comment
+T06,yes,Bulk submit,"Tick Group exceptions, open a group whose action is Create journal entry, submit and confirm",The confirmation shows the number of exceptions; adjusting journals are created and posted as part of the submission,"Number of journals posted, total amount, who confirmed"
+T07,yes,Undo,Undo one of the exceptions addressed in T06 and enter a reason,"The exception goes back to open exceptions. Check what happens to the journal already posted: the docs we read do not say",Reason text and the status of the posted journal
+T08,no,Bulk limits,Include a Match exceptions row in a bulk submission,The row is skipped and a message says how many were skipped,Message text
+T09,yes,Exception limit,"In the sandbox, set a low daily limit and let the agent reach it","Alerts at 50, 75 and 90 % of the limit and a notification when a run is skipped",Alert recipients and timestamps
+T10,yes,Audit trail,Open Addressed exceptions > Activity and the agent card,"Fix suggested by agent and Reconciled entries appear; matching records exist in the msdyn_erpagentactivity Dataverse table",Export of the activity records
+T11,yes,Cancel,"As system administrator, delete the batch job that belongs to the agent",The agent action is cancelled,Batch job ID and time
+T12,no,Language,Open the same exception as a reviewer whose language is not EN-US,Suggested action shows a recommended action instead of a summary,Which reviewers are affected
+T13,no,Custom grouping,Change the grouping criteria and then select Reset to AI suggestions,The agent summary disappears with custom grouping and comes back after the reset,Screenshot
+T14,no,Snapshot,After closing a fiscal period, open the snapshot column for the pilot module and legal entity,The snapshot summarises auto-reconciled transactions and addressed exceptions,Snapshot export filed with the close

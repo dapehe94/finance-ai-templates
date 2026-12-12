@@ -1,0 +1,8 @@
+{
+  "label": "Record action without mapped approver (fictitious)",
+  "session_role": "AF Close Operator MCP",
+  "calls": [
+    {"tool": "ns_getRecordActionMetadata", "args": {"recordType": "vendorbill", "id": "99"}},
+    {"tool": "ns_executeRecordAction", "args": {"recordType": "vendorbill", "id": "99", "action": "approve"}}
+  ]
+}

@@ -1,0 +1,6 @@
+id_proveedor,proveedor,nif,dominio_correo_habitual,telefono_en_ficha,ultimos4_cuenta,plazo_pago_dias,nota
+V001,Papelería Norte (inventada),EX-10000001,papeleria-norte.example,+00 100 000 101,2231,30,
+V002,Embalajes Brillo (inventada),EX-10000002,embalajes-brillo.example,+00 100 000 102,6640,30,
+V003,Repartos Costa (inventada),EX-10000003,repartos-costa.example,+00 100 000 103,9015,15,
+V004,Delta Servicios TI (inventada),EX-10000004,delta-servicios-ti.example,+00 100 000 104,5520,30,
+V005,Limpiezas Fresno (inventada),EX-10000005,limpiezas-fresno.example,+00 100 000 105,3308,30,Contrato mensual

@@ -1,0 +1,10 @@
+payment_id,severity,code,detail
+P05,high,RECENT_BANK_CHANGE,vendor bank details changed 7 days ago (cool-down 15)
+P06,high,PIX_KEY_NOT_IN_MASTER,Pix key differs from the vendor master: call the vendor on a known number
+P07,high,ALREADY_PAID,invoice NF-881 is in the paid history
+P07,high,BOLETO_ALREADY_PAID,same boleto line is in the paid history
+P07,medium,BOLETO_OVERDUE,due 2026-10-28 (interest/fine may apply; re-issue?)
+P07,medium,BOLETO_NEW_BANK,issuer bank 001 not seen before for this vendor
+P08,high,PAY_MORE_THAN_INVOICE,"pays 1100.00, invoice is 1000.00"
+P09,high,BOLETO_INVALID,general check digit is wrong (typo or tampered line)
+P10,high,SOD_SELF_APPROVAL,requester also appears as approver

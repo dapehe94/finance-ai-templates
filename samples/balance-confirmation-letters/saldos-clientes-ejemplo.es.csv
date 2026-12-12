@@ -1,0 +1,12 @@
+id_cliente,cliente,email_facturacion,email_ultimo_cambio,factura,fecha_factura,vencimiento,importe,seleccionado_por_auditor
+C01,Alfa Comercial S.L. (inventado),cuentas@alfacomercial.example,2024-03-11,F-2026-1188,2026-11-14,2026-12-14,4200.00,S
+C01,Alfa Comercial S.L. (inventado),cuentas@alfacomercial.example,2024-03-11,F-2026-1302,2026-12-12,2027-01-11,3150.00,S
+C02,Beta Hoteles S.A. (inventado),proveedores@betahoteles.example,2023-09-02,F-2026-1215,2026-11-20,2026-12-20,9980.00,S
+C02,Beta Hoteles S.A. (inventado),proveedores@betahoteles.example,2023-09-02,F-2026-1347,2026-12-18,2027-01-17,2500.00,S
+C03,Gamma Clínicas S.L. (inventado),administracion@gammaclinicas.example,2025-06-20,F-2026-1290,2026-12-05,2027-01-04,5600.00,S
+C04,Delta Alimentación S.L. (inventado),deltaalimentacion.pagos@correogratis.example,2026-11-28,F-2026-1120,2026-10-30,2026-11-29,11400.00,S
+C04,Delta Alimentación S.L. (inventado),deltaalimentacion.pagos@correogratis.example,2026-11-28,F-2026-1333,2026-12-15,2027-01-14,7500.00,S
+C05,Épsilon Estudio S.L. (inventado),admin@epsilonestudio.example,2025-01-15,F-2026-1371,2026-12-22,2027-01-21,2310.00,S
+C06,Zeta Logística S.L. (inventado),pagos@zetalogistica.example,2024-10-08,F-2026-1240,2026-11-25,2026-12-25,6750.00,S
+C07,Eta Panadería S.L. (inventado),pedidos@etapanaderia.example,2025-02-27,F-2026-1355,2026-12-19,2027-01-18,4120.00,N
+C08,Theta Gimnasio S.L. (inventado),facturas@thetagimnasio.example,2024-05-30,F-2026-1360,2026-12-20,2027-01-19,3730.00,N

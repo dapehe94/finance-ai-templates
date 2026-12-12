@@ -1,0 +1,12 @@
+Sociedad;Contraparte;Fecha;Referencia;Concepto;Importe EUR (pagos en negativo)
+Matriz (ejemplo);Filial (ejemplo);30/11/2026;MF-2026-11;Comisión de gestión noviembre;12000,00
+Matriz (ejemplo);Filial (ejemplo);15/12/2026;INS-2026-12;Refacturación seguro diciembre;3600,00
+Matriz (ejemplo);Filial (ejemplo);22/12/2026;PAY-MF-2026-11;Cobro de la comisión de noviembre;-12000,00
+Matriz (ejemplo);Filial (ejemplo);28/12/2026;GS-2026-12-041;Mercancía enviada el 28/12 (albarán 041);8450,00
+Matriz (ejemplo);Filial (ejemplo);31/12/2026;MF-2026-12;Comisión de gestión diciembre;12000,00
+Matriz (ejemplo);Filial (ejemplo);31/12/2026;INT-2026-Q4;Intereses del préstamo 4T 2026;1250,00
+Filial (ejemplo);Matriz (ejemplo);30/11/2026;MF-2026-11;Comisión de gestión noviembre;12000,00
+Filial (ejemplo);Matriz (ejemplo);16/12/2026;INS-2026-12;Refacturación seguro diciembre;3060,00
+Filial (ejemplo);Matriz (ejemplo);22/12/2026;PAY-MF-2026-11;Pago a la matriz de la comisión de noviembre;-12000,00
+Filial (ejemplo);Matriz (ejemplo);31/12/2026;MF-2026-12;Comisión de gestión diciembre;12000,00
+Filial (ejemplo);Matriz (ejemplo);31/12/2026;PAY-MF-2026-12;Pago a la matriz de la comisión de diciembre;-12000,00

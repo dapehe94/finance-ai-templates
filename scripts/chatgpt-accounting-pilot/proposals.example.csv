@@ -1,0 +1,11 @@
+proposal_id,company,doc_type,counterparty,doc_number,doc_date,account,net,tax_rate,tax,gross,source_ref,prepared_by,approved_by,status_in_app,write_route,chatgpt_flag
+P-01,Taller Norte SL,bill,Gestoría Medina SLP,GM-2026-214,2026-11-12,623000,350.00,21,73.50,423.50,mail:2026-11-12 Medina,chatgpt,lucia.p,,holded-mcp,
+P-02,Taller Norte SL,bill,Ferretería Ruiz SA,FR-2026-0388,2026-11-03,622000,375.00,21,78.75,453.75,mail:2026-11-03 Ruiz,chatgpt,lucia.p,,holded-mcp,
+P-03,Taller Norte SL,bill,Suministros Delta SL,SD-5531,2026-11-14,600000,1240.00,21,260.40,1500.40,drive:/facturas/SD-5531.pdf,chatgpt,lucia.p,,computer-use,
+P-04,Taller Norte SL,bill,Maquinaria Iberia SA,MI-2026-071,2026-11-18,600000,4800.00,21,1008.00,5808.00,mail:2026-11-18 Iberia,chatgpt,,,holded-mcp,
+P-05,Taller Norte SL,bill,Imprenta Sol SL,IS-0099,2026-10-28,629000,180.00,21,37.80,217.80,mail:2026-10-28 Sol,chatgpt,lucia.p,,holded-mcp,
+P-06,Taller Norte SL,bill,Transportes Faro SL,TF-1207,2026-11-19,629000,260.00,21,52.60,312.60,mail:2026-11-19 Faro,chatgpt,lucia.p,,holded-mcp,
+P-07,Taller Sur SL,bill,Gestoría Medina SLP,GM-2026-215,2026-11-12,623000,350.00,21,73.50,423.50,mail:2026-11-12 Medina,chatgpt,lucia.p,,holded-mcp,client switched
+P-08,Taller Norte SL,bill,Seguros Roque SA,SR-88213,2026-11-20,572000,95.00,0,0.00,95.00,mail:2026-11-20 Roque,chatgpt,chatgpt,unknown,holded-mcp,
+P-09,Taller Norte SL,bill,Café Plaza SL,,2026-11-21,629000,45.00,7,3.15,48.15,photo:receipt-1121.jpg,chatgpt,lucia.p,,xero,IGIC or IVA unclear
+P-10,Taller Norte SL,bill,Gestoría Medina SLP,GM-2026-214,2026-11-12,623000,350.00,21,73.50,423.50,mail:2026-11-12 Medina,chatgpt,lucia.p,,holded-mcp,

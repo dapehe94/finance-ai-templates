@@ -1,0 +1,46 @@
+{
+  "environment": "production",
+  "review_period": {
+    "start": "2026-11-02",
+    "end": "2026-11-30"
+  },
+  "allowed_client_patterns": [
+    "^example-claude/",
+    "^openai-mcp/"
+  ],
+  "ai_enabled_users": [
+    {
+      "name": "Ana Ruiz",
+      "email": "ana.ruiz@example.com",
+      "role": "AP Clerk - MCP read/draft"
+    },
+    {
+      "name": "Tom Hale",
+      "email": "tom.hale@example.com",
+      "role": "Controller - MCP read only"
+    }
+  ],
+  "sensitive_record_types": [
+    "Journal Entry",
+    "Vendor Bill",
+    "Vendor Payment",
+    "Vendor",
+    "Customer Payment"
+  ],
+  "sensitive_fields": [
+    "Amount",
+    "Account",
+    "Approval Status",
+    "Payment Hold",
+    "Bank Account Number",
+    "Posting Period",
+    "Entity"
+  ],
+  "permission_record_types": [
+    "Role",
+    "Manage Roles"
+  ],
+  "approved_changes": [],
+  "match_window_minutes": 10,
+  "failure_alert": 5
+}

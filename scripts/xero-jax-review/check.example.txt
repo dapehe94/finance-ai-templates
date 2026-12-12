@@ -1,0 +1,5 @@
+Lines in log: 22 | reconciled by JAX: 21 | manual: 1
+By method: Manual 1, Match 6, Memory 5, Prediction 4, Rule 6
+To review: 15 (10 must-check, 5 other) -> review-sample.example.csv
+DO NOT LOCK 2026-11-30: 9 must-check line(s) on or before that date are unchecked (after the lock date you cannot use Remove & Redo on them without removing the lock).
+Sign-off: reviewed by ________  date ________  period ________

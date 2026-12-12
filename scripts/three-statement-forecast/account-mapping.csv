@@ -1,0 +1,24 @@
+account,line,statement
+700,Revenue,PL
+600,COGS,PL
+610,COGS,PL
+621,Opex,PL
+624,Opex,PL
+627,Opex,PL
+628,Opex,PL
+629,Opex,PL
+640,Payroll,PL
+642,Payroll,PL
+681,Depreciation,PL
+662,Interest,PL
+630,Tax,PL
+572,Cash,BS
+430,Receivables,BS
+300,Inventory,BS
+216,PPE,BS
+281,PPE,BS
+400,Payables,BS
+4752,Tax payable,BS
+170,Debt,BS
+100,Equity,BS
+113,Equity,BS

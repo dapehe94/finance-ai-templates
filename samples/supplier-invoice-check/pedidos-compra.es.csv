@@ -1,0 +1,7 @@
+pedido,id_proveedor,articulo,cantidad_pedida,precio_unitario_eur,cantidad_recibida,fecha_recepcion
+PO-2026-0412,V001,"Papel A4, caja de 5 paquetes",40,18.50,40,2026-11-28
+PO-2026-0412,V001,Tóner TX-20,6,64.00,6,2026-11-28
+PO-2026-0418,V002,Caja de cartón 40x30x30,500,0.95,500,2026-11-27
+PO-2026-0421,V003,"Ruta de reparto local, noviembre",12,45.00,12,2026-11-30
+PO-2026-0425,V004,"Soporte informático, diciembre (cuota mensual)",1,850.00,1,2026-12-01
+PO-2026-0300,V005,"Limpieza de oficina, contrato mensual",1,380.00,1,2026-11-30

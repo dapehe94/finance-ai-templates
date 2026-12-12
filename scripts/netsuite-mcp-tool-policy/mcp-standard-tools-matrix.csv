@@ -1,0 +1,26 @@
+name,group,effect,risk,required_permission,official_description,finance_note
+ns_attachFile,File Cabinet,attach,attach,-,Attaches an existing File Cabinet file to a NetSuite record.,Changes the audit trail of a record without deleting the file.
+ns_detachFile,File Cabinet,detach,attach,-,Removes a file's attachment to a record without deleting the file.,Can break the documentary trail of a bill or journal.
+ns_getFolderByPath,File Cabinet,read,read,-,Lists the files and folders directly in a specified folder.,Read-only navigation of File Cabinet.
+ns_getIdFromPath,File Cabinet,read,read,-,Resolves a file or folder path to its internal ID.,Read-only path resolution.
+ns_getPathFromId,File Cabinet,read,read,-,Resolves a file or folder internal ID to its complete path.,Read-only path resolution.
+ns_searchFiles,File Cabinet,read,read,-,Searches file names across accessible File Cabinet folders.,Read-only search.
+ns_createRecord,Record,create,write,REST Web Services (Full),Creates a new record in NetSuite.,"Can create journals, bills, invoices and other REST-supported records. Needs a dedicated MCP role and sandbox rehearsal."
+ns_getRecord,Record,read,read,REST Web Services (Full),Retrieves a record in NetSuite.,Read of a single record. Still needs REST Full for Standard Tools record family.
+ns_getRecordTransformMetadata,Record,read,read,REST Web Services (Full),Lists supported transformations from one NetSuite record type to another.,Metadata only; does not transform.
+ns_getRecordTypeMetadata,Record,read,read,REST Web Services (Full),"Retrieves metadata for NetSuite record types, including available fields and data types.",Metadata only.
+ns_transformRecord,Record,transform,write,REST Web Services (Full),Transforms an existing NetSuite record into a new record of a supported target type.,Creates a new record from another (e.g. sales order to invoice). Treat as write.
+ns_updateRecord,Record,update,write,REST Web Services (Full),Updates an existing record in NetSuite.,"Can change amounts, dates, statuses and custom fields on live records."
+ns_getRecordActionMetadata,Record Action,read,read,-,Returns actions available for a record type or a specific record.,Discovery only.
+ns_executeRecordAction,Record Action,execute,execute,-,Executes an available action for a specific record.,Highest impact in this SuiteApp. Map each action to a named approver before allowing.
+ns_getAccountingBooks,Report,read,read,-,Returns accounting books that can filter report results.,Report filter helper.
+ns_getAccountingContexts,Report,read,read,-,Returns accounting contexts that can filter report results.,Report filter helper.
+ns_getNexusIds,Report,read,read,-,Returns nexuses that can filter report results.,Report filter helper.
+ns_getSubsidiaries,Report,read,read,-,Returns subsidiaries that can filter report results.,Report filter helper.
+ns_listAllReports,Report,read,read,-,Returns a list of all standard and custom reports in your NetSuite account.,Inventory of reports.
+ns_runReport,Report,read,read,-,Runs a report in your NetSuite account and displays the results.,Read-only report execution; can still expose sensitive figures.
+ns_getSessionInfo,Runtime,read,read,-,"Returns account and role information, enabled features, granted permissions and preference values for the current session.",Useful to verify which role the connector is actually using.
+ns_listSavedSearches,Saved Search,read,read,Perform Search (View),Returns a list of all saved searches in your NetSuite account.,Inventory of searches.
+ns_runSavedSearch,Saved Search,read,read,Perform Search (View),Runs an existing saved search from your NetSuite account.,Read-only search execution.
+ns_runCustomSuiteQL,SuiteQL,read,read,-,Runs a custom SuiteQL query. Only read-only queries are supported.,Officially read-only. Still can dump large sensitive datasets.
+ns_getSuiteQLMetadata,SuiteQL,read,read,-,Retrieves metadata for NetSuite records accessible with SuiteQL.,Metadata only.

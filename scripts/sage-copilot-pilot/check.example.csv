@@ -1,0 +1,6 @@
+severity,code,agent,user,object,detail
+HIGH,ROLE_DRIFT,Vendor Insights (example partner agent),,Vendor,Agent role gained edit since the baseline. Was it a developer update?
+HIGH,WRITE_ON_SENSITIVE,Vendor Insights (example partner agent),ap.clerk1,Vendor,Through the agent this user could edit on a sensitive object.
+HIGH,WRITE_ON_SENSITIVE,Vendor Insights (example partner agent),ap.clerk2,Vendor,Through the agent this user could edit on a sensitive object.
+HIGH,WRITE_ON_SENSITIVE,Vendor Insights (example partner agent),ap.manager,Vendor,Through the agent this user could edit on a sensitive object.
+MEDIUM,AGENT_ROLE_ON_USER,AGENT Spend Analytics,fpa.analyst,,Agent role assigned to a person: they inherit any future permissions the agent's developer adds.

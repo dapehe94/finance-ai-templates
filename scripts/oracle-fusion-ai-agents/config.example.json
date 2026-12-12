@@ -1,0 +1,8 @@
+{
+  "production_environments": 1,
+  "monthly_allocation_per_prod_env": 30000,
+  "pooled_units_per_month": 0,
+  "list_price_usd_per_100k_units": 1000,
+  "budget_owner": "Financial controller (fictitious)",
+  "_source": "Oracle Fusion Cloud Service Descriptions v110526 and Oracle Fusion Cloud Service Global Price List, 5 November 2026. Volumes and tokens in workloads.example.csv are fictitious assumptions."
+}

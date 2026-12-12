@@ -1,0 +1,11 @@
+Date,Record Type,Record ID,User,Role,Context,AI Used,Action,Field,Old Value,New Value
+2026-11-10 09:12,Vendor Bill,VB-1042,Ana Ruiz,AP Clerk - MCP read/draft,Web Services,AI Connector Service (example-claude/1.0),Create,Record,,Created
+2026-11-10 09:13,Vendor Bill,VB-1042,Ana Ruiz,AP Clerk - MCP read/draft,Web Services,AI Connector Service (example-claude/1.0),Set,Memo,,Office lease Nov
+2026-11-12 15:40,Journal Entry,JE-2210,Tom Hale,Controller - MCP read only,Web Services,AI Connector Service (openai-mcp/1.0.0),Change,Amount,"1,250.00","12,500.00"
+2026-11-14 11:05,Customer,C-88,Tom Hale,Controller - MCP read only,Web Services,AI Connector Service (openai-mcp/1.0.0),Change,Comments,,Asked for remittance
+2026-11-18 08:30,Vendor,V-301,Ana Ruiz,AP Clerk - MCP read/draft,Web Services,AI Connector Service (my-agent-dev/0.3),Change,Bank Account Number,****1234,****9876
+2026-11-20 10:00,Role,AP Clerk - MCP read/draft,Tom Hale,Controller - MCP read only,Web Services,AI Connector Service (openai-mcp/1.0.0),Change,Permission: Vendor Payment,None,Full
+2026-11-21 16:45,Vendor Bill,VB-1077,Ana Ruiz,AP Clerk - MCP read/draft,REST Web Services,,Change,Approval Status,Pending Approval,Approved
+2026-11-24 09:02,Customer Payment,CP-551,Sam Ortiz,A/R Clerk,Web Services,AI Connector Service (example-claude/1.0),Change,Memo,,Matched to INV-778
+2026-11-25 13:20,Vendor Bill,VB-1080,Ana Ruiz,AP Clerk - MCP read/draft,Web Services,AI Connector Service (example-claude/1.0 (compatible; very-long-agent-wrapper-name-for-finance-team-proxy) [...],Set,Memo,,Utilities
+2026-11-26 10:10,Vendor Bill,VB-1081,Ana Ruiz,AP Clerk - MCP read/draft,UI,,Change,Approval Status,Pending Approval,Approved

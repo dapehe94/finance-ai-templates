@@ -1,0 +1,25 @@
+tool,scope,action,customer_facing,suggested_control
+qbo_contact_search_customer,contact.tools.customer.read,read,no,allow
+qbo_catalog_search_products,catalog.tools.item.read,read,no,allow
+qbo_sales_get_sales_orders,sales.tools.salesorder.read,read,no,allow
+qbo_sales_get_invoices,sales.tools.invoice.read,read,no,allow
+qbo_sales_get_settings,sales.tools.settings.read,read,no,allow
+qbo_sales_get_estimates,sales.tools.estimate.read,read,no,allow
+qbo_sales_get_payment_links,sales.tools.payment-link.read,read,no,allow
+qbo_contact_create_customer,contact.tools.customer,create master data,no,human confirms name + email against a source document
+qbo_catalog_create_product,catalog.tools.item,create master data,no,deny in chat; products and income accounts owned by the bookkeeper
+qbo_sales_create_sales_order_workflow,sales.tools.salesorder,create,no,draft only; human checks PO number and amount
+qbo_sales_close_sales_order,sales.tools.salesorder,update status,no,human confirms
+qbo_sales_create_invoice,sales.tools.invoice,create,no,draft only; daily review with chat_invoice_review.py
+qbo_sales_update_invoice,sales.tools.invoice,update,no (until re-sent),human confirms; never on paid invoices
+qbo_sales_duplicate_invoice,sales.tools.invoice,create (copy),no,human confirms date + lines; R1 duplicate check
+qbo_sales_create_estimate,sales.tools.estimate,create,no,draft only
+qbo_sales_update_estimate,sales.tools.estimate,update,no (until re-sent),human confirms
+qbo_sales_duplicate_estimate,sales.tools.estimate,create (copy),no,human confirms
+qbo_sales_create_payment_link,sales.tools.payment-link,create,no (until sent),human confirms invoice number + amount
+qbo_sales_update_settings,sales.tools.settings,change company settings,indirectly,deny in chat
+qbo_sales_delete_invoice,sales.tools.invoice,delete,no,deny in chat; void or delete only in QuickBooks by the bookkeeper
+qbo_sales_delete_estimate,sales.tools.estimate,delete,no,deny in chat
+qbo_sales_send_invoice,sales.tools.invoice,send to customer,yes,named person approves each send; check email on file (R3)
+qbo_sales_send_estimate,sales.tools.estimate,send to customer,yes,named person approves each send
+qbo_sales_send_payment_link,sales.tools.payment-link,send to customer,yes,named person approves each send

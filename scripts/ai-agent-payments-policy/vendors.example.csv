@@ -1,0 +1,5 @@
+vendor_id,name,tax_id,pix_key,iban,bank_details_changed_on,allowlisted,boleto_banks
+V100,Papelaria Exemplo Ltda,11222333000181,11222333000181,,2025-06-01,yes,341
+V200,Transportes Ficticios SA,12ABC34501DE35,financeiro@transportes-ficticios.example,,2024-01-10,yes,237
+V300,Consultoria Modelo Ltda,52998224725,+5511987654321,,2026-11-10,no,
+V400,Proveedor Ejemplo SL,B00000000,,ES9121000418450200051332,2023-03-01,no,

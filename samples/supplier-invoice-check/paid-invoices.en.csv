@@ -1,0 +1,5 @@
+supplier_id,supplier_name,invoice_number,invoice_date,total_eur,paid_date
+V005,Fernwood Cleaning (invented),FW-2026-104,2026-10-02,459.80,2026-10-30
+V001,Northline Office Supplies (invented),NL-2026-0874,2026-11-03,612.92,2026-11-25
+V005,Fernwood Cleaning (invented),FW-2026-118,2026-11-03,459.80,2026-11-28
+V004,Delta IT Services (invented),DIT-2026-0381,2026-11-01,1028.50,2026-11-28

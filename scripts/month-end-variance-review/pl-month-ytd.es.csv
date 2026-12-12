@@ -1,0 +1,11 @@
+line,group,month_actual,month_prior_year,month_budget,ytd_actual,ytd_prior_year,ytd_budget
+Ventas de producto,income,412000,388000,430000,3486000,3215000,3560000
+Ingresos por servicios,income,96000,71000,90000,812000,640000,780000
+Coste de ventas,cogs,251000,229000,258000,2128000,1949000,2150000
+Gastos de personal,opex,138000,121000,132000,1205000,1066000,1188000
+Marketing,opex,21000,26000,24000,214000,198000,216000
+Alquileres e instalaciones,opex,18500,17800,18500,166500,160200,166500
+Informática y software,opex,14200,9800,11000,118600,86400,99000
+Otros gastos de explotación,opex,9800,10400,10000,93500,91800,90000
+Amortización,below_ebitda,12000,11000,12000,108000,99000,108000
+Gastos financieros netos,below_ebitda,4100,5200,4000,38900,47500,36000

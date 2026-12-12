@@ -1,0 +1,16 @@
+log_line,date,bank_account,method,amount,contact,account_code,tax_rate,doc_ref,checked,reasons
+3,2026-11-03,Business Current,Match,1200.00,Acme Retail (fictitious),200,20% (VAT on Income),INV-0101,no,MUST: Match applied a payment to INV-0101 - confirm it is the right invoice/bill
+5,2026-11-04,Business Current,Prediction,-23.40,,404,20% (VAT on Expenses),,no,"MUST: Prediction (based on other Xero users, not your history) | MUST: tax rate '20% (VAT on Expenses)' not allowed for account 404 | CHECK: no contact on a JAX line"
+6,2026-11-05,Business Current,Match,-3150.00,Northwind Ltd (fictitious),300,20% (VAT on Expenses),BILL-0077,yes,MUST: Match applied a payment to BILL-0077 - confirm it is the right invoice/bill | MUST: amount 3150.00 >= high_value_amount
+7,2026-11-06,Business Current,Match,-5000.00,,,,,no,MUST: amount 5000.00 >= high_value_amount | CHECK: no contact on a JAX line | CHECK: spend line with no file attached
+8,2026-11-07,Business Current,Match,640.00,Beta Studio (fictitious),200,20% (VAT on Income),INV-0098,no,MUST: Match applied a payment to INV-0098 - confirm it is the right invoice/bill
+11,2026-11-11,Business Current,Prediction,-750.00,J Smith,835,No VAT,,no,"MUST: Prediction (based on other Xero users, not your history) | MUST: prediction coded to sensitive account 835 | CHECK: spend line with no file attached"
+13,2026-11-13,Business Current,Prediction,-62.10,Rail (fictitious),493,Zero Rated Expenses,,no,"MUST: Prediction (based on other Xero users, not your history)"
+15,2026-11-17,Business Current,Match,980.00,Acme Retail (fictitious),200,20% (VAT on Income),INV-0107,no,MUST: Match applied a payment to INV-0107 - confirm it is the right invoice/bill
+22,2026-11-26,Business Current,Match,2750.00,Gamma LLP (fictitious),200,20% (VAT on Income),INV-0110,no,MUST: Match applied a payment to INV-0110 - confirm it is the right invoice/bill | MUST: amount 2750.00 >= high_value_amount
+23,2026-11-27,Business Current,Prediction,-189.00,Hotel (fictitious),493,20% (VAT on Expenses),,no,"MUST: Prediction (based on other Xero users, not your history) | CHECK: spend line with no file attached"
+4,2026-11-03,Business Current,Memory,-99.00,Cloudy Hosting (fictitious),429,20% (VAT on Expenses),,no,CHECK: spend line with no file attached
+9,2026-11-09,Business Current,Memory,-86.50,Bistro (fictitious),420,20% (VAT on Expenses),,no,CHECK: spend line with no file attached
+10,2026-11-10,Business Current,Rule,-35.00,Phone Co (fictitious),489,20% (VAT on Expenses),,no,SAMPLE: random check of a Rule/Memory/Match line
+16,2026-11-18,Business Current,Memory,-4.80,Cafe (fictitious),420,20% (VAT on Expenses),,no,SAMPLE: random check of a Rule/Memory/Match line
+17,2026-11-19,Business Current,Rule,-12.00,Bank,404,No VAT,,no,SAMPLE: random check of a Rule/Memory/Match line

@@ -1,0 +1,11 @@
+payment_id,vendor_id,amount,method,approvals_needed,approvals_have,decision
+P01,V100,1530.75,boleto,0,0,AUTO_OK
+P02,V200,980.00,boleto,0,0,AUTO_OK
+P03,V400,7400.00,iban,2,2,READY
+P04,V400,62000.00,iban,3,1,NEEDS_APPROVAL
+P05,V300,3500.00,pix,1,1,BLOCK
+P06,V200,1200.00,pix,1,0,BLOCK
+P07,V200,4200.00,boleto,1,1,BLOCK
+P08,V100,1100.00,pix,1,1,BLOCK
+P09,V100,640.00,boleto,1,1,BLOCK
+P10,V400,900.00,iban,1,0,BLOCK

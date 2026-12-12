@@ -1,0 +1,9 @@
+{
+  "company": "Example Wholesale Ltd (fictitious)",
+  "write_permissions": ["add", "edit", "delete", "approve", "post", "pay"],
+  "sensitive_objects": ["Vendor", "AP Payment", "GL Journal entry", "Bank account"],
+  "sod_pairs": [
+    {"name": "edit vendor master data and pay vendors", "a": ["Vendor", "edit"], "b": ["AP Payment", "pay"]},
+    {"name": "enter bills and approve them", "a": ["AP Bill", "add"], "b": ["AP Bill", "approve"]}
+  ]
+}

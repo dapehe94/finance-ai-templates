@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)",
+      "Read(./exports/bank/**)",
+      "Bash(git push *)"
+    ],
+    "ask": [
+      "Bash(curl *)",
+      "Bash(psql *)",
+      "WebFetch"
+    ],
+    "allow": [
+      "Bash(python3 scripts/close_checks.py *)"
+    ]
+  }
+}

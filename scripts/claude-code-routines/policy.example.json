@@ -1,0 +1,8 @@
+{
+  "approval_threshold": "1000.00",
+  "tolerance": "0.00",
+  "closed_periods": ["2026-08", "2026-09"],
+  "agent_identities": ["claude-routine", "svc-finance-bot"],
+  "forbidden_actions": ["post_journal", "approve_invoice", "create_payment", "reconcile_in_erp", "send_email", "delete_record"],
+  "allowed_accounts": ["410000", "430000", "572000", "621000", "626000", "629000", "662000", "769000"]
+}

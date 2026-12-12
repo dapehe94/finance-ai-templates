@@ -1,0 +1,12 @@
+Entity,Counterparty,Date,Reference,Description,Amount EUR (payments negative)
+Parent (sample),Subsidiary (sample),30/11/2026,MF-2026-11,Management fee November,12000.00
+Parent (sample),Subsidiary (sample),15/12/2026,INS-2026-12,Insurance recharge December,3600.00
+Parent (sample),Subsidiary (sample),22/12/2026,PAY-MF-2026-11,Payment received for November fee,-12000.00
+Parent (sample),Subsidiary (sample),28/12/2026,GS-2026-12-041,Goods shipped 28/12 (delivery note 041),8450.00
+Parent (sample),Subsidiary (sample),31/12/2026,MF-2026-12,Management fee December,12000.00
+Parent (sample),Subsidiary (sample),31/12/2026,INT-2026-Q4,Loan interest Q4 2026,1250.00
+Subsidiary (sample),Parent (sample),30/11/2026,MF-2026-11,Management fee November,12000.00
+Subsidiary (sample),Parent (sample),16/12/2026,INS-2026-12,Insurance recharge December,3060.00
+Subsidiary (sample),Parent (sample),22/12/2026,PAY-MF-2026-11,Payment to parent for November fee,-12000.00
+Subsidiary (sample),Parent (sample),31/12/2026,MF-2026-12,Management fee December,12000.00
+Subsidiary (sample),Parent (sample),31/12/2026,PAY-MF-2026-12,Payment to parent for December fee,-12000.00

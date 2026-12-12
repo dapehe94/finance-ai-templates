@@ -1,0 +1,3 @@
+agent,agent_role,enabled,user_roles_with_access,owner,notes
+Vendor Insights (example partner agent),AGENT Vendor Insights,yes,AP Clerk|AP Manager,AP Manager,Fictitious agent for the example
+Spend Analytics (example partner agent),AGENT Spend Analytics,yes,FP&A Analyst|Controller,Controller,Fictitious agent for the example

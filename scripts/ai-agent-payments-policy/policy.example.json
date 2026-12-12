@@ -1,0 +1,19 @@
+{
+  "phase": 2,
+  "currency": "BRL",
+  "amount_tolerance": 0.01,
+  "bank_change_cooldown_days": 15,
+  "sod": true,
+  "approval_bands": [
+    {"up_to": 5000, "approvals": 1},
+    {"up_to": 50000, "approvals": 2},
+    {"up_to": null, "approvals": 3}
+  ],
+  "auto_pay": {
+    "max_amount": 2000,
+    "methods": ["boleto", "pix"],
+    "vendor_allowlist_only": true,
+    "max_daily_total": 10000,
+    "max_items_per_day": 20
+  }
+}

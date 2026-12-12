@@ -1,0 +1,11 @@
+agent,process,action_type,llm_type,environment,actions_per_run,tokens_per_action,runs_per_month
+Ledger Agentic Application - daily flux outcome,record to report,fusion_claw,frontier,production,6,40000,22
+Ledger Agentic Application - Ask Oracle questions,record to report,general,balanced,production,1,6000,400
+Payables Agent - invoice ingestion,accounts payable,general,basic,production,3,9000,4000
+Payables Period Close Workspace,accounts payable,general,balanced,production,4,15000,20
+Payments Agent - early-pay offers,payments,general,balanced,production,3,12000,60
+Cash Processing Agent - bank statement reconciliation,treasury,general,balanced,production,2,20000,110
+Collector Workspace - account research,collections,fusion_claw,byo,production,4,30000,150
+Close pack PDF report,record to report,document,frontier,production,1,60000,1
+Ledger outcome testing,record to report,fusion_claw,frontier,test,6,40000,15
+Cash positioning outcome (misconfigured),treasury,fusion_claw,balanced,production,3,20000,22

@@ -1,0 +1,23 @@
+statement,line,2024,2025
+Income statement,Revenue,4200,4830
+Income statement,Cost of sales,-2730,-3236
+Income statement,Personnel costs,-690,-760
+Income statement,Other operating expenses,-380,-414
+Income statement,Depreciation,-120,-135
+Income statement,Finance costs,-40,-62
+Income statement,Income tax,-60,-56
+Income statement,Net profit,180,167
+Balance sheet,Non-current assets (net),1150,1260
+Balance sheet,Inventories,520,690
+Balance sheet,Trade receivables,700,950
+Balance sheet,Cash,310,140
+Balance sheet,Total assets,2680,3040
+Balance sheet,Equity,1250,1337
+Balance sheet,Long-term bank debt,500,560
+Balance sheet,Short-term bank debt,150,280
+Balance sheet,Trade payables,610,700
+Balance sheet,Other current liabilities,170,163
+Balance sheet,Total equity and liabilities,2680,3040
+Notes,Units,EUR thousands,EUR thousands
+Notes,Dividends paid in the year,0,80
+Notes,Data,Invented sample by Agents Finance,Invented sample by Agents Finance

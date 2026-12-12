@@ -1,0 +1,8 @@
+severity,code,legal_entity,area,voucher,main_account,message
+high,no_second_reviewer,EU01,AP,APINV-1004,200100,create_journal_entry for 27000.00 without an independent reviewer (materiality 10000.00).
+high,accept_over_tolerance,EU01,BANK,BNK-5003,110200,Accepted without change with a difference of 145.90 (policy allows 5.00).
+info,override,EU01,BANK,BNK-5003,110200,"Agent suggested link_transactions, person chose accept_without_change."
+medium,no_comment,US01,AP,APINV-7002,200100,No reason comment: the audit trail will not say why.
+medium,undone,US01,AR,GJ-0950,130100,Action was undone: check the reason and the final state.
+medium,bulk_group_over_materiality,,,group G2,,Bulk group of 2 exceptions totals 27860.00 (policy 25000.00): split it or get a second review.
+medium,unaddressed,US01,AP,APINV-7003,200100,Shadow check finds in_subledger_not_in_ledger for -27300.00 but the action log has no row for it.

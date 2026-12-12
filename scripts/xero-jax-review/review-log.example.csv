@@ -1,0 +1,23 @@
+date,bank_account,description,amount,method,doc_ref,contact,account_code,tax_rate,files,checked,checked_by
+2026-11-02,Business Current,CARD 4421 OFFICE SUPPLIES,-48.20,Rule,,Stationery Co (fictitious),429,20% (VAT on Expenses),1,,
+2026-11-03,Business Current,FPS IN ACME RETAIL,1200.00,Match,INV-0101,Acme Retail (fictitious),200,20% (VAT on Income),0,,
+2026-11-03,Business Current,DD CLOUD HOSTING,-99.00,Memory,,Cloudy Hosting (fictitious),429,20% (VAT on Expenses),0,,
+2026-11-04,Business Current,CARD 4421 TAXI,-23.40,Prediction,,,404,20% (VAT on Expenses),0,,
+2026-11-05,Business Current,BACS NORTHWIND LTD,-3150.00,Match,BILL-0077,Northwind Ltd (fictitious),300,20% (VAT on Expenses),1,yes,AB
+2026-11-06,Business Current,TFR TO SAVINGS,-5000.00,Match,,,,,0,,
+2026-11-07,Business Current,FPS IN BETA STUDIO,640.00,Match,INV-0098,Beta Studio (fictitious),200,20% (VAT on Income),0,,
+2026-11-09,Business Current,CARD 4421 RESTAURANT,-86.50,Memory,,Bistro (fictitious),420,20% (VAT on Expenses),0,,
+2026-11-10,Business Current,DD MOBILE PHONE,-35.00,Rule,,Phone Co (fictitious),489,20% (VAT on Expenses),1,,
+2026-11-11,Business Current,FPS OUT J SMITH,-750.00,Prediction,,J Smith,835,No VAT,0,,
+2026-11-12,Business Current,CARD 4421 SOFTWARE SUB,-19.99,Memory,,Soft Inc (fictitious),400,20% (VAT on Expenses),0,,
+2026-11-13,Business Current,CARD 4421 TRAINS,-62.10,Prediction,,Rail (fictitious),493,Zero Rated Expenses,0,,
+2026-11-16,Business Current,DD INSURANCE,-210.00,Rule,,Insurer (fictitious),433,Exempt Expenses,1,,
+2026-11-17,Business Current,FPS IN ACME RETAIL,980.00,Match,INV-0107,Acme Retail (fictitious),200,20% (VAT on Income),0,,
+2026-11-18,Business Current,CARD 4421 COFFEE,-4.80,Memory,,Cafe (fictitious),420,20% (VAT on Expenses),0,,
+2026-11-19,Business Current,BANK CHARGES,-12.00,Rule,,Bank,404,No VAT,0,,
+2026-11-20,Business Current,CARD 4421 STATIONERY,-15.60,Rule,,Stationery Co (fictitious),429,20% (VAT on Expenses),0,,
+2026-11-23,Business Current,CHQ 000123,-400.00,Manual,,Landlord (fictitious),469,No VAT,1,yes,AB
+2026-11-24,Business Current,CARD 4421 PARKING,-8.00,Memory,,Car Park (fictitious),493,20% (VAT on Expenses),0,,
+2026-11-25,Business Current,DD ACCOUNTING SOFTWARE,-42.00,Rule,,Xero (fictitious line),485,20% (VAT on Expenses),1,,
+2026-11-26,Business Current,FPS IN GAMMA LLP,2750.00,Match,INV-0110,Gamma LLP (fictitious),200,20% (VAT on Income),0,,
+2026-11-27,Business Current,CARD 4421 HOTEL,-189.00,Prediction,,Hotel (fictitious),493,20% (VAT on Expenses),0,,

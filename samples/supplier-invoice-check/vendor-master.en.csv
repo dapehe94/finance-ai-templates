@@ -1,0 +1,6 @@
+supplier_id,supplier_name,tax_id,usual_email_domain,phone_on_file,bank_account_last4,payment_terms_days,note
+V001,Northline Office Supplies (invented),EX-10000001,northline-office.example,+00 100 000 101,2231,30,
+V002,Brightpack Packaging (invented),EX-10000002,brightpack.example,+00 100 000 102,6640,30,
+V003,Coastal Local Delivery (invented),EX-10000003,coastal-delivery.example,+00 100 000 103,9015,15,
+V004,Delta IT Services (invented),EX-10000004,delta-it-services.example,+00 100 000 104,5520,30,
+V005,Fernwood Cleaning (invented),EX-10000005,fernwood-cleaning.example,+00 100 000 105,3308,30,Monthly contract

@@ -1,0 +1,9 @@
+proposal_id,from_account,to_account,currency,amount,value_date,proposed_by,approved_by
+TP-001,ES01-OPS-A,ES01-PAY-B,EUR,300000,2026-11-24,joule-agent,cash.manager.1
+TP-002,DE01-OPS-A,PT01-OPS-C,EUR,120000,2026-11-24,joule-agent,cash.manager.1
+TP-003,PT01-COL-B,PT01-OPS-C,EUR,150000,2026-11-24,joule-agent,cash.manager.1
+TP-004,ES01-TAX-A,ES01-PAY-B,EUR,40000,2026-11-24,joule-agent,cash.manager.1
+TP-005,US01-RES-D,US01-OPS-D,USD,75000,2026-11-24,joule-agent,
+TP-006,ES01-OPS-A,DE01-OPS-A,EUR,350000,2026-11-24,joule-agent,joule-agent
+TP-007,DE01-OPS-A,ES01-OPS-A,EUR,600000,2026-11-24,joule-agent,cash.manager.2
+TP-008,ES01-OPS-A,ES01-PAY-B,EUR,300000,2026-11-24,joule-agent,cash.manager.1

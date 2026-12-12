@@ -1,0 +1,11 @@
+{
+  "company": "Taller Norte SL",
+  "closed_through": "2026-10-31",
+  "approval_threshold": 3000,
+  "allowed_tax_rates": [21, 10, 4, 0],
+  "restricted_accounts": ["572000", "475000", "465000", "100000"],
+  "read_only_connectors": ["xero", "bill", "freshbooks"],
+  "screen_routes": ["computer-use"],
+  "non_human_users": ["chatgpt", "holded-mcp", "integration-user"],
+  "tolerance": "0.01"
+}

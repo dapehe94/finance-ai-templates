@@ -1,0 +1,19 @@
+role,object,permissions
+AP Clerk,AP Bill,List|View|Add|Edit
+AP Clerk,Vendor,List|View|Add|Edit
+AP Clerk,Purchase order,List|View
+AP Manager,AP Bill,List|View|Approve
+AP Manager,AP Payment,List|View|Add|Pay
+AP Manager,Vendor,List|View
+Controller,GL Journal entry,List|View|Add|Edit|Post
+Controller,GL Account balance,List|View
+Controller,AP Bill,List|View
+Controller,AR Invoice,List|View
+FP&A Analyst,GL Account balance,List|View
+FP&A Analyst,Budget,List|View|Edit
+AGENT Vendor Insights,AP Bill,List|View
+AGENT Vendor Insights,Vendor,List|View|Edit
+AGENT Vendor Insights,AP Payment,List|View
+AGENT Spend Analytics,GL Account balance,List|View
+AGENT Spend Analytics,Budget,List|View
+AGENT Spend Analytics,AR Invoice,List|View
